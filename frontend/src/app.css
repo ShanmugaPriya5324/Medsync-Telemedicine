@@ -1,0 +1,304 @@
+/* 🌿 Global */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e8f5e9, #e3f2fd);
+  color: #333;
+}
+
+/* 🩺 Main Container */
+.app-container {
+  background: #ffffff;
+  margin: 40px auto;
+  padding: 30px 35px;
+  max-width: 750px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* 🏷️ Heading */
+.app-container h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+/* ℹ️ Description */
+.app-container p {
+  text-align: center;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* 🌐 Language selector */
+.language-select {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.language-select select {
+  margin-left: 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  cursor: pointer;
+}
+
+/* ✍️ Textarea */
+textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #4caf50;
+}
+
+/* 🎤 Buttons container */
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* 🔘 Buttons */
+button {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* 🎤 Speak button */
+button.speak-btn {
+  background: #1976d2;
+  color: white;
+  font-weight: 600;
+}
+
+/* 🤖 Ask AI button */
+button.ask-btn {
+  background: #43a047;
+  color: #fff;
+}
+
+/* Disabled */
+button:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
+}
+
+/* 🧠 Response Card */
+.response-card {
+  margin-top: 25px;
+  padding: 18px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  border-left: 6px solid #4caf50;
+}
+
+/* 🧠 AI Response text formatting */
+.response-card p {
+  line-height: 1.7;
+  margin-top: 10px;
+  white-space: pre-line;
+}
+
+.ai-text {
+  text-align: left;          
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.ai-text strong {
+  font-weight: 600;          
+}
+
+.ai-text ul {
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+.ai-text li {
+  margin-bottom: 6px;
+}
+
+.ai-text h2,
+.ai-text h3 {
+  margin-top: 14px;
+  color: #2e7d32;
+}
+
+/* 🩺 Doctor recommendation */
+.doctor {
+  margin-top: 18px;
+  font-size: 16px;
+  color: #2e7d32;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 📹 Consult button alignment */
+.video-btn {
+  margin-top: 18px;
+  padding: 10px 22px;
+  font-size: 15px;
+  border-radius: 8px;
+  background: #e53935;
+  color: white;
+  border: none;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.video-btn:hover {
+  background: #c62828;
+}
+
+
+/* 📱 Mobile responsive */
+@media (max-width: 600px) {
+  .app-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+}
+
+/* 🧾 Patient Details Form */
+.patient-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.patient-form input,
+.patient-form select {
+  flex: 1;
+  min-width: 120px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.patient-form input:focus,
+.patient-form select:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+/* ✍️ Textarea */
+textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+
+/* 🎤 Buttons row */
+.button-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.speak-btn {
+  background: #1976d2;
+  color: white;
+}
+
+.ask-btn {
+  background: #2e7d32;
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
+}
+
+/* 🤖 AI Response Card */
+.response-card {
+  margin-top: 25px;
+  padding: 18px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  border-left: 6px solid #4caf50;
+  text-align: left;
+}
+
+/* AI text */
+.ai-text {
+  text-align: left;
+  line-height: 1.7;
+  font-size: 15px;
+  white-space: pre-line;
+}
+
+/* 🩺 Doctor recommendation */
+.doctor {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* 📹 Video call button */
+.video-btn {
+  margin-top: 12px;
+  background: #d32f2f;
+  color: white;
+}
+
+.video-btn:hover {
+  background: #b71c1c;
+}
+
+/* 📱 Mobile friendly */
+@media (max-width: 600px) {
+  .patient-form {
+    flex-direction: column;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+}
+
+.description {
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #444;
+}
